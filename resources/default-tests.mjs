@@ -773,7 +773,7 @@ export const defaultSuites = [
     {
         name: "TodoMVC-Jaspr-Dart2JS-O4",
         url: "experimental/todomvc-dart-jaspr/dist/out-dart2js-O4/index.html",
-        tags: ["todomvc", "experimental"],
+        tags: ["default", "todomvc"],
         async prepare(page) {
             (await page.waitForElement(".new-todo")).focus();
         },
@@ -801,7 +801,7 @@ export const defaultSuites = [
     {
         name: "TodoMVC-Jaspr-Dart2Wasm-O2",
         url: "experimental/todomvc-dart-jaspr/dist/out-dart2wasm-O2/index.html",
-        tags: ["todomvc", "experimental"],
+        tags: ["default", "todomvc"],
         disabled: true,
         async prepare(page) {
             (await page.waitForElement(".new-todo")).focus();
